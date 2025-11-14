@@ -1,0 +1,6 @@
+plt.plot(x, y, marker='o', linestyle='-', color='b')
+plt.title("Temperature Variation Over a Week")
+plt.xlabel("Day of the Week")
+plt.ylabel("Temperature (°C)")
+plt.xticks(rotation=45)
+plt.show()
